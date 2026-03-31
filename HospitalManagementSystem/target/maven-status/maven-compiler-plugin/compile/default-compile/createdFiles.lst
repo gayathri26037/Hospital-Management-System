@@ -1,0 +1,10 @@
+com\hospital\repository\PatientRepository.class
+com\hospital\controller\UpdatePatientController.class
+com\hospital\model\Patient.class
+com\hospital\controller\DeletePatientController.class
+com\hospital\controller\ViewPatientController.class
+com\hospital\controller\AddPatientController.class
+com\hospital\service\PatientServiceImpl.class
+com\hospital\service\PatientService.class
+com\hospital\HospitalApplication.class
+com\hospital\controller\HomeController.class
